@@ -1,0 +1,146 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+.header {
+    background-color: rgba(247, 105, 58, 0.804);
+    text-align: center;
+}
+
+.menu {
+    background-color: rgb(14, 41, 35);
+    text-align: center;
+}
+.menu >a{
+    padding: 10px;
+    font-size: 20px;
+    color: white;
+    display: inline;
+    text-align: center;
+    text-decoration: none;
+
+}
+
+.main {
+    width: 100%;
+    float: left;
+}
+
+.leftsidebar {
+    background-color: darkkhaki;
+    width: 30%;
+    float: left;
+    text-align: center;
+}
+
+.content {
+    width: 75%;
+    background-color: rgb(89, 214, 16);
+    float: right;
+    text-align: center;
+}
+.footer{
+    background-color: rgb(54, 207, 207);
+    text-align: center;
+}
+#logo{
+    color: aliceblue;
+    padding: 20px;
+    font-size: 50px;
+    width: 25%;
+  
+   
+}
+#login{
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    border: solid 3px;
+    padding: 20px;
+    border-color: white;
+} 
+
+
+
+
+
+ /* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* HEADER
+.header {
+    background-color: #1e3a8a;
+    height: 90px;
+    padding: 0 30px;
+    overflow: hidden;
+}
+
+#logo {
+    float: left;
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+    line-height: 90px;
+}
+
+#login {
+    float: right;
+    line-height: 90px;
+}
+
+#login button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+ MENU 
+.menu {
+    background-color: #2563eb;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 22px;
+}
+
+/* MAIN 
+.main {
+    width: 100%;
+    overflow: hidden;
+    background-color: #f3f4f6;
+}
+
+.leftsidebar {
+    width: 25%;
+    float: left;
+    background-color: #e5e7eb;
+    min-height: 350px;
+    padding: 20px;
+    text-align: center;
+    font-weight: bold;
+}
+
+.content {
+    width: 75%;
+    float: left;
+    background-color: white;
+    min-height: 350px;
+    padding: 20px;
+    text-align: center;
+}
+
+
+.footer {
+    background-color: #111827;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    clear: both;
+} */
